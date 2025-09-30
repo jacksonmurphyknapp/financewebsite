@@ -1,0 +1,32 @@
+/* External CSS file shared across all pages */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ccffcc;
+    margin: 20px;
+  }
+  
+  header {
+    background-color: #eee;
+    padding: 15px;
+    text-align: center;
+  }
+  
+  header nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+  }
+  
+  header nav a:hover {
+    color: #4682b4;
+  }
+  
+  section {
+    margin: 20px 0;
+  }
+  
+  img {
+    border-radius: 10px;
+  }
+  
